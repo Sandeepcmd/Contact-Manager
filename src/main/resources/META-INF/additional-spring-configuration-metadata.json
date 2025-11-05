@@ -1,0 +1,42 @@
+{"properties": [
+  {
+    "name": "EMAIL_HOST",
+    "type": "java.lang.String",
+    "description": "A description for 'EMAIL_HOST'"
+  },
+  {
+    "name": "EMAIL_USERNAME",
+    "type": "java.lang.String",
+    "description": "A description for 'EMAIL_USERNAME'"
+  },
+  {
+    "name": "EMAIL_PORT",
+    "type": "java.lang.String",
+    "description": "A description for 'EMAIL_PORT'"
+  },
+  {
+    "name": "EMAIL_PASSWORD",
+    "type": "java.lang.String",
+    "description": "A description for 'EMAIL_PASSWORD'"
+  },
+  {
+    "name": "EMAIL_DOMAIN",
+    "type": "java.lang.String",
+    "description": "A description for 'EMAIL_DOMAIN'"
+  },
+  {
+    "name": "CLOUDINARY_API_KEY",
+    "type": "java.lang.String",
+    "description": "A description for 'CLOUDINARY_API_KEY'"
+  },
+  {
+    "name": "CLOUDINARY_API_SECRET",
+    "type": "java.lang.String",
+    "description": "A description for 'CLOUDINARY_API_SECRET'"
+  },
+  {
+    "name": "CLOUDINARY_NAME",
+    "type": "java.lang.String",
+    "description": "A description for 'CLOUDINARY_NAME'"
+  }
+]}
